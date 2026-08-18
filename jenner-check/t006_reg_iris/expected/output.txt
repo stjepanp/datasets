@@ -1,0 +1,29 @@
+                                      Procjena modela obicnom linearnom regresijom
+
+                                                   The REG Procedure
+                                                     Model: MODEL1
+                                    Dependent Variable: SepalWidth Sepal width (cm)
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         1.33451      1.33451     18.35    <.0001
+Error                  48         3.49049      0.07272
+Corrected Total        49         4.82500
+
+Root MSE           0.26966    R-Square            0.2766
+Dependent Mean       2.77000    Adj R-Sq            0.2615
+Coeff Var          9.73516
+
+                                 Parameter Estimates
+
+Variable     Label                    DF  Estimate  Standard Error   t Value  Pr > |t|
+-----------  -----------------  --------  --------  --------------  --------  --------
+Intercept    Intercept                 1   0.87215         0.44466      1.96    0.0556
+SepalLength  Sepal length (cm)         1   0.31972         0.07463      4.28    <.0001
+
+                                      Procjena modela obicnom linearnom regresijom
+
+
+  Obs  _MODEL_  _TYPE_    _DEPVAR_        _RMSE_     INTERCEPT   SEPALLENGTH  SEPALWIDTH
+-----  -------  ------  ----------  ------------  ------------  ------------  ----------
+    1  MODEL1   PARMS   SepalWidth  0.2696638128  0.8721459648  0.3197193455          -1

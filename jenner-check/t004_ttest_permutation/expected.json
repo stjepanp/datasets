@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T01:32:00Z",
+  "_captured_run_id": "r_704c049c583e414484de18189a309094",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote studija (16 rows, 2 columns).",
+    "NOTE: PROC TTEST statement used.",
+    "NOTE: PROC PLAN",
+    "NOTE: Design written (1280 rows, 2 columns)"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

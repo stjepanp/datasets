@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T01:20:00Z",
+  "_captured_run_id": "r_8301af881d9c42728c8bb5e647d3e38e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote scores (14 rows, 2 columns).",
+    "NOTE: Wrote param_boot_male (98 rows, 3 columns).",
+    "NOTE: Wrote param_boot_female (98 rows, 3 columns).",
+    "NOTE: Wrote sve_skupa (14 rows, 9 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

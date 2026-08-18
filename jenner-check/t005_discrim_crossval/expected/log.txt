@@ -1,0 +1,241 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA normal1
+
+
+NOTE: Wrote normal1 (48 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA normal2
+
+
+NOTE: Wrote normal2 (48 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA normal1
+
+
+NOTE: Read 48 rows from normal1.
+NOTE: Wrote normal1 (48 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA normal2
+
+
+NOTE: Read 48 rows from normal2.
+NOTE: Wrote normal2 (48 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA podaci
+
+
+NOTE: Read 48 rows from normal1.
+NOTE: Wrote podaci (48 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=podaci data=normal2
+
+NOTE: Appended 48 rows.
+NOTE: PROC SORT data=podaci
+
+NOTE: Read 96 rows from podaci.
+NOTE: Wrote podaci (96 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA podaci
+
+
+NOTE: Read 96 rows from podaci.
+NOTE: Wrote podaci (96 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DISCRIM data=podaci method=Normal pool=Yes
+
+NOTE: BY Group: rep=1
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   g1: 12
+NOTE:   g2: 12
+NOTE: Class Means:
+NOTE:   g1: 0.0688, -0.0209
+NOTE:   g2: 0.6242, 0.5389
+NOTE: Resubstitution Error Rate: 0.3750
+NOTE: Cross-Validation Error Rate: 0.4583
+NOTE: Confusion Matrix:
+NOTE:      8    4
+NOTE:      5    7
+NOTE: Univariate ANOVA Results:
+NOTE:   Variable              F-Value    Pr > F
+NOTE:   x                       2.2634   0.146685
+NOTE:   y                       2.1598   0.155823
+NOTE: Multivariate Statistics:
+NOTE:   Wilks' Lambda: 0.8866 (p = 0.282712)
+NOTE: Classification Results:
+NOTE:   Obs  True Class      Predicted Class  Correct
+NOTE:     1  g1              g1               Yes
+NOTE:     2  g1              g2               No
+NOTE:     3  g1              g1               Yes
+NOTE:     4  g1              g1               Yes
+NOTE:     5  g1              g2               No
+NOTE:     6  g1              g2               No
+NOTE:     7  g1              g1               Yes
+NOTE:     8  g1              g1               Yes
+NOTE:     9  g1              g1               Yes
+NOTE:    10  g1              g1               Yes
+NOTE:    11  g1              g1               Yes
+NOTE:    12  g2              g1               No
+NOTE:    13  g2              g2               Yes
+NOTE:    14  g2              g2               Yes
+NOTE:    15  g2              g1               No
+NOTE:    16  g2              g1               No
+NOTE:    17  g2              g1               No
+NOTE:    18  g2              g2               Yes
+NOTE:    19  g2              g1               No
+NOTE:    20  g2              g2               Yes
+NOTE:    21  g2              g2               Yes
+NOTE:    22  g2              g2               Yes
+NOTE:    23  g2              g2               Yes
+NOTE:    24  g1              g2               No
+NOTE: PROC DISCRIM: 24 observations, 2 variables, method=Normal, pool=Yes
+NOTE: BY Group: rep=2
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   g1: 12
+NOTE:   g2: 12
+NOTE: Class Means:
+NOTE:   g1: -0.0014, 0.1102
+NOTE:   g2: 1.2084, 0.7659
+NOTE: Resubstitution Error Rate: 0.2083
+NOTE: Cross-Validation Error Rate: 0.2917
+NOTE: Confusion Matrix:
+NOTE:     10    2
+NOTE:      3    9
+NOTE: Univariate ANOVA Results:
+NOTE:   Variable              F-Value    Pr > F
+NOTE:   x                       7.4302   0.012341
+NOTE:   y                       2.1459   0.157099
+NOTE: Multivariate Statistics:
+NOTE:   Wilks' Lambda: 0.7445 (p = 0.045167)
+NOTE: Classification Results:
+NOTE:   Obs  True Class      Predicted Class  Correct
+NOTE:     1  g2              g1               No
+NOTE:     2  g1              g1               Yes
+NOTE:     3  g1              g2               No
+NOTE:     4  g1              g1               Yes
+NOTE:     5  g1              g1               Yes
+NOTE:     6  g1              g1               Yes
+NOTE:     7  g1              g1               Yes
+NOTE:     8  g1              g1               Yes
+NOTE:     9  g1              g1               Yes
+NOTE:    10  g1              g1               Yes
+NOTE:    11  g1              g2               No
+NOTE:    12  g1              g1               Yes
+NOTE:    13  g1              g1               Yes
+NOTE:    14  g2              g1               No
+NOTE:    15  g2              g2               Yes
+NOTE:    16  g2              g2               Yes
+NOTE:    17  g2              g2               Yes
+NOTE:    18  g2              g2               Yes
+NOTE:    19  g2              g2               Yes
+NOTE:    20  g2              g2               Yes
+NOTE:    21  g2              g2               Yes
+NOTE:    22  g2              g2               Yes
+NOTE:    23  g2              g1               No
+NOTE:    24  g2              g2               Yes
+NOTE: PROC DISCRIM: 24 observations, 2 variables, method=Normal, pool=Yes
+NOTE: BY Group: rep=3
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   g1: 12
+NOTE:   g2: 12
+NOTE: Class Means:
+NOTE:   g1: -0.0136, -0.6723
+NOTE:   g2: 1.0628, 0.9049
+NOTE: Resubstitution Error Rate: 0.2083
+NOTE: Cross-Validation Error Rate: 0.2083
+NOTE: Confusion Matrix:
+NOTE:     10    2
+NOTE:      3    9
+NOTE: Univariate ANOVA Results:
+NOTE:   Variable              F-Value    Pr > F
+NOTE:   x                       7.3535   0.012738
+NOTE:   y                      13.7799   0.001214
+NOTE: Multivariate Statistics:
+NOTE:   Wilks' Lambda: 0.6010 (p = 0.004766)
+NOTE: Classification Results:
+NOTE:   Obs  True Class      Predicted Class  Correct
+NOTE:     1  g1              g1               Yes
+NOTE:     2  g1              g1               Yes
+NOTE:     3  g1              g1               Yes
+NOTE:     4  g1              g1               Yes
+NOTE:     5  g1              g1               Yes
+NOTE:     6  g1              g2               No
+NOTE:     7  g1              g1               Yes
+NOTE:     8  g1              g1               Yes
+NOTE:     9  g1              g1               Yes
+NOTE:    10  g1              g1               Yes
+NOTE:    11  g1              g2               No
+NOTE:    12  g2              g1               No
+NOTE:    13  g2              g2               Yes
+NOTE:    14  g2              g2               Yes
+NOTE:    15  g2              g2               Yes
+NOTE:    16  g2              g2               Yes
+NOTE:    17  g2              g2               Yes
+NOTE:    18  g2              g1               No
+NOTE:    19  g2              g2               Yes
+NOTE:    20  g2              g2               Yes
+NOTE:    21  g2              g1               No
+NOTE:    22  g2              g2               Yes
+NOTE:    23  g2              g2               Yes
+NOTE:    24  g1              g1               Yes
+NOTE: PROC DISCRIM: 24 observations, 2 variables, method=Normal, pool=Yes
+NOTE: BY Group: rep=4
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   g1: 12
+NOTE:   g2: 12
+NOTE: Class Means:
+NOTE:   g1: 0.5303, 0.5995
+NOTE:   g2: 0.7638, 0.5118
+NOTE: Resubstitution Error Rate: 0.4583
+NOTE: Cross-Validation Error Rate: 0.4583
+NOTE: Confusion Matrix:
+NOTE:      6    6
+NOTE:      5    7
+NOTE: Univariate ANOVA Results:
+NOTE:   Variable              F-Value    Pr > F
+NOTE:   x                       0.2882   0.596784
+NOTE:   y                       0.0685   0.796016
+NOTE: Multivariate Statistics:
+NOTE:   Wilks' Lambda: 0.9699 (p = 0.725785)
+NOTE: Classification Results:
+NOTE:   Obs  True Class      Predicted Class  Correct
+NOTE:     1  g2              g2               Yes
+NOTE:     2  g1              g1               Yes
+NOTE:     3  g1              g1               Yes
+NOTE:     4  g1              g2               No
+NOTE:     5  g1              g2               No
+NOTE:     6  g1              g1               Yes
+NOTE:     7  g1              g1               Yes
+NOTE:     8  g1              g2               No
+NOTE:     9  g1              g1               Yes
+NOTE:    10  g1              g2               No
+NOTE:    11  g1              g1               Yes
+NOTE:    12  g1              g2               No
+NOTE:    13  g1              g2               No
+NOTE:    14  g2              g1               No
+NOTE:    15  g2              g1               No
+NOTE:    16  g2              g1               No
+NOTE:    17  g2              g1               No
+NOTE:    18  g2              g2               Yes
+NOTE:    19  g2              g2               Yes
+NOTE:    20  g2              g2               Yes
+NOTE:    21  g2              g2               Yes
+NOTE:    22  g2              g1               No
+NOTE:    23  g2              g2               Yes
+NOTE:    24  g2              g2               Yes
+NOTE: PROC DISCRIM: 24 observations, 2 variables, method=Normal, pool=Yes

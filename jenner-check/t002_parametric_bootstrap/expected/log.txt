@@ -1,0 +1,77 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA scores
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 14 rows from DATALINES.
+NOTE: Wrote scores (14 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scores
+
+
+NOTE: Read 14 rows from scores.
+NOTE: Wrote scores (14 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA grupa1
+
+
+NOTE: Read 7 rows from scores.
+NOTE: Wrote grupa1 (7 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA grupa2
+
+
+NOTE: Read 7 rows from scores.
+NOTE: Wrote grupa2 (7 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset out has 2 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _NULL_
+
+
+NOTE: Read 2 rows from out.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+mean1 = 81.85714285714286 std1 = 4.059087394500206 median1 =           82 mean2 = 76.85714285714286 std2 = 2.5448360411214073 median2 =           77
+NOTE: DATA param_boot_male
+
+
+NOTE: Wrote param_boot_male (98 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset mean_and_median_male has 14 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA param_boot_female
+
+
+NOTE: Wrote param_boot_female (98 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset mean_and_median_female has 14 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA sve_skupa
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 14 rows from mean_and_median_male.
+NOTE: Read 14 rows from mean_and_median_female.
+NOTE: Wrote sve_skupa (14 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

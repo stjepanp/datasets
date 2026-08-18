@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_bernoulli_freq",
+  "source_file": "RS/1. kolokvij/kodovi/zadaca1.sas",
+  "source_blob_sha": "3ef6fbac2feea1268d1f5f7814ddb8be50393ddc",
+  "source_commit": "9f9fbd24a084807f8e239c57dff6aabe7cf81af0",
+  "notes": "'2. zadatak': Bernoulli(0.25) simulation via CALL STREAMINIT/RAND, then PROC MEANS and PROC FREQ, adapted from the exam script. Edits: nrep trimmed from 1000 to 90 (DO-loop output has no external input row count for OBS= to cap, so the hosted API's unlicensed-tier 100-row ceiling applies directly to generated rows); added 'tables berni;' to PROC FREQ -- the original had no TABLES statement, which tabulates every variable including the loop counter REP (a 90-row noise table), whereas the author's own comment shows they cared only about berni's frequency."
+}

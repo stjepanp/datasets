@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T01:45:00Z",
+  "_captured_run_id": "r_758a5caa28234352b41d97c1dad019e0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote iris (50 rows, 2 columns).",
+    "NOTE: PROC REG data=iris",
+    "NOTE: OUTEST dataset out written with 1 observations.",
+    "NOTE: PROC PRINT completed: 1 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

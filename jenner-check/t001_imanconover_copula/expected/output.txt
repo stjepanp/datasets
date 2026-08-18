@@ -1,0 +1,19 @@
+ 1.00 0.72-0.69-0.03
+ 0.72 1.00-0.95-0.04
+-0.69-0.95 1.00-0.13
+-0.03-0.04-0.13 1.00
+
+                    The CORR Procedure
+          3 Variables:    Invoice price   City miles per gallon   Weight in pounds
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Invoice price               100  26476.29000  7235.71135  2647629.00000  17472.00000  51187.00000
+City miles per gallon       100     19.97000     3.35284     1997.00000     12.00000     25.00000
+Weight in pounds            100   3495.00000   586.55991   349500.00000   2735.00000   5260.00000
+   Spearman Correlation Coefficients, N = 100
+             Invoice  MPG_City    Weight
+--------  --------  --------  --------
+Invoice    1.00000  -0.47197   0.37571
+MPG_City  -0.47197   1.00000  -0.41718
+Weight     0.37571  -0.41718   1.00000

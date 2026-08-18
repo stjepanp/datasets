@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_reg_iris",
+  "source_file": "RS/2. kolokvij/kodovi/zadaca8.sas",
+  "source_blob_sha": "2f172826f43dfac7be45500c77da15b920c28e90",
+  "source_commit": "9f9fbd24a084807f8e239c57dff6aabe7cf81af0",
+  "notes": "Part (a) of '3. zadatak': simple linear regression of SepalWidth on SepalLength (PROC REG with OUTEST=) on one species subset of sashelp.iris, adapted from the exam script (the bootstrap parts of the same task depend on an %include of an external jackboot.sas macro library not present in the repo, so only this self-contained piece was kept). Edit: filtered species changed from 'Virginica' to 'Versicolor' -- Jenner's built-in sashelp.iris currently ships only 100 rows covering Setosa/Versicolor and has no Virginica rows at all, so the original WHERE clause silently produced an empty dataset; noted as a possible data-fidelity gap worth a closer look, see run log."
+}
