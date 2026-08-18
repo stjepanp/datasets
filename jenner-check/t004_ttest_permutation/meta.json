@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_ttest_permutation",
+  "source_file": "RS/1. kolokvij/kodovi/zad2A_SLS.sas",
+  "source_blob_sha": "1ee668c22c4c57570130d5f4ffa6cb00b7a2ac48",
+  "source_commit": "9f9fbd24a084807f8e239c57dff6aabe7cf81af0",
+  "notes": "Parts 'a' and the start of 'b' from an exam script comparing two groups with PROC TTEST, then setting up a permutation test (PROC MEANS/TRANSPOSE + PROC PLAN's random factor design for resampling group labels). Edits: n_perm trimmed from 300 to 80 to keep runtime reasonable; the later steps that merge the permuted design back and compute the permutation p-value were left out of this bundle (they depend on multiple chained data steps not essential to demonstrating the technique) -- everything included runs unmodified from the source logic."
+}

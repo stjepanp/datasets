@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_imanconover_copula",
+  "source_file": "RS/2. kolokvij/kodovi/zadaca4.sas",
+  "source_blob_sha": "68fbcde8a6821adbf906de2cbfcd2a7dfe80a5c5",
+  "source_commit": "9f9fbd24a084807f8e239c57dff6aabe7cf81af0",
+  "notes": "Iman-Conover rank-correlation transform (PROC IML) generating four marginal distributions, plus PROC CORR (Spearman) against sashelp.cars, adapted from the exam script's 'zadatak 1' and part of 'zadatak 2'. Edits: the PROC COPULA section was dropped (Jenner does not support PROC COPULA); the CALL RANDGEN loop that indexed a distribution-name variable was unrolled into four literal calls after Jenner's parser rejected a variable expression there (an IML idiom SAS itself supports per the RANDGEN doc) -- filed as a regression test, see run log."
+}

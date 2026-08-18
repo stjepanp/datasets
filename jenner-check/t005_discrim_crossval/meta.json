@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_discrim_crossval",
+  "source_file": "RS/2. kolokvij/Dodatno/2kol_10/zad3_10_discrim.sas",
+  "source_blob_sha": "bfad1ebf499daddd6d10788fecdb9c94f0314f5c",
+  "source_commit": "9f9fbd24a084807f8e239c57dff6aabe7cf81af0",
+  "notes": "Part 'a' of a Monte Carlo study of linear discriminant analysis cross-validation error: generates two correlated bivariate-normal groups (CALL STREAMINIT/RAND) and classifies with PROC DISCRIM's leave-one-out CROSSVALIDATE, by rep. Edits: broj_replikacija trimmed from 500 to 4 and velicina_uzorka from 100 to 12 per group (DO-loop generated rows, so the 500x100 original would need the row cap raised); dropped the 'ODS OUTPUT ErrorCrossVal=' capture and the downstream PROC MEANS summarizing it -- Jenner's PROC DISCRIM CROSSVALIDATE does not populate an ErrorCrossVal ODS table the way SAS 9.4 documents, so that piece was left out of this bundle rather than silently mis-summarized; the per-rep Cross-Validation Error Rate is still visible directly in PROC DISCRIM's own log/listing."
+}

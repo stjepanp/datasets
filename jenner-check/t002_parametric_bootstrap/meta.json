@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_parametric_bootstrap",
+  "source_file": "RS/2. kolokvij/Dodatno/2kol_10/zad4_10.sas",
+  "source_blob_sha": "9b5c26cff13677a7d4a8933254f87c063cdea93f",
+  "source_commit": "9f9fbd24a084807f8e239c57dff6aabe7cf81af0",
+  "notes": "Parametric bootstrap (1000 reps in the original) for a 90% CI on the absolute difference in group means/medians, with inline DATALINES already in the script. Edits: bootstrap rep count trimmed from 1000 to 14 per group so the DO-loop-generated dataset (98 rows) stays under the hosted API's unlicensed-tier 100-row output ceiling -- the technique, seeds, and formulas are unchanged from the original."
+}

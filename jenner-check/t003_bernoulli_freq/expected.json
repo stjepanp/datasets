@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T01:25:00Z",
+  "_captured_run_id": "r_0112ecf41a394c2089cd01485a2d2d28",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote bernouli (90 rows, 2 columns).",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

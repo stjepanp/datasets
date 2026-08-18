@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T01:38:00Z",
+  "_captured_run_id": "r_33c081d5134b48bda7aaf0ca4b696983",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote podaci (96 rows, 6 columns).",
+    "NOTE: PROC DISCRIM data=podaci method=Normal pool=Yes",
+    "NOTE: BY Group: rep=4",
+    "NOTE: PROC DISCRIM: 24 observations, 2 variables, method=Normal, pool=Yes"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
